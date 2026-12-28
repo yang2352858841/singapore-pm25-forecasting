@@ -18,8 +18,8 @@ Install uv for your operating system by following the [official uv installation 
 Clone the public submission repository and start the app:
 
 ```sh
-git clone --branch main https://github.com/yang2352858841/singapore-pm25-msc-submission.git
-cd singapore-pm25-msc-submission
+git clone --branch main https://github.com/yang2352858841/singapore-pm25-forecasting.git
+cd singapore-pm25-forecasting
 uv sync --locked
 uv run --locked python -m streamlit run streamlit_app.py
 ```
